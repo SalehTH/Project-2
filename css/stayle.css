@@ -1,0 +1,152 @@
+body {
+    margin: 0;
+    background-color: rgb(5, 4, 4);
+}
+
+@font-face {
+    font-family: persion;
+    src: url(./font/IRANSansWeb\(FaNum\).woff2);
+}
+
+* {
+    font-family: persion;
+}
+
+.banner {
+    font-size: xx-large;
+    font-weight: bold;
+    height: 3em;
+    background-color: rgb(5, 4, 4);
+    color: #66FF33;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.menu {
+    background-color: #141A18;
+    position: sticky;
+    top: 0;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    animation-name: show;
+    animation-duration: 3s;
+    animation-fill-mode: forwards;
+}
+
+div>a {
+    text-decoration: none;
+    font-size: large;
+    color: white;
+}
+
+ul {
+    position: absolute;
+    list-style-type: none;
+    display: none;
+
+}
+
+.menu li:hover {
+    color: #66FF33;
+    transform: scale(1.1);
+    transition: all .5s;
+}
+
+.menu div {
+    transition: all .5s;
+    color: white;
+    font-size: large;
+    text-decoration: none;
+}
+
+.content:hover {
+    transform: scale(1.1);
+}
+
+.content:hover>ul {
+    display: initial;
+    background-color: #141A18;
+    top: .5em;
+    border-radius: 10px;
+    flex-direction: column;
+    border: 2px green solid;
+    animation-name: show;
+    animation-duration: 2s;
+    animation-fill-mode: forwards;
+}
+
+
+.footer {
+    color: #9CA3AF;
+    font-size: xx-large;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-content: center;
+}
+
+.center img {
+    width: 100%;
+}
+
+.logo div:first-of-type {
+    position: fixed;
+    bottom: 3em;
+    right: 2em;
+}
+
+.logo div:last-of-type {
+    position: fixed;
+    bottom: 3em;
+    left: 2em;
+}
+
+.logo img {
+    border-radius: 50%;
+}
+
+@keyframes show {
+    from {
+        height: 0;
+        overflow: hidden;
+        padding: 0;
+        width: 0;
+    }
+
+    to {
+        height: inherit;
+        overflow: initial;
+        padding: .5em;
+        width: inherit;
+    }
+}
+
+@keyframes color {
+    0% {
+        color: #66ff3354;
+        right: 0;
+    }
+
+    35% {
+        color: #66ff339b;
+        right: 35%;
+    }
+
+    70% {
+        color: #66ff33ce;
+        right: 70%;
+    }
+
+    100% {
+        color: #66ff33;
+        right: 100%;
+    }
+}
