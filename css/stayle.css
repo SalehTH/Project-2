@@ -74,7 +74,7 @@ ul {
 .content:hover>ul {
     display: initial;
     background-color: #141A18;
-    top: .5em;
+    top: 1em;
     border-radius: 10px;
     flex-direction: column;
     border: 2px green solid;
